@@ -2,7 +2,7 @@
 
 Tablero interactivo de accesos a las áreas protegidas de la **Administración de Parques Nacionales** — Dirección Nacional de Uso Público, Dirección de Concesiones.
 
-Período: **octubre 2023 a septiembre 2026** · 11 dependencias. La comparación interanual usa ciclos completos de doce meses, de octubre a septiembre, contados hacia atrás desde el 30 de septiembre de 2026 (oct 23–sep 24, oct 24–sep 25 y oct 25–sep 26).
+Período: **noviembre 2023 a octubre 2026** · 11 dependencias. La comparación interanual usa ciclos completos de doce meses, de noviembre a octubre, contados hacia atrás desde el 31 de octubre de 2026 (nov 23–oct 24, nov 24–oct 25 y nov 25–oct 26).
 
 ## Qué muestra
 
@@ -10,13 +10,13 @@ Período: **octubre 2023 a septiembre 2026** · 11 dependencias. La comparación
 - **Ingresos netos de comisiones**: el monto que efectivamente queda para la administración. Es el indicador principal del tablero.
 - **Comisiones a Tercerizadoras**: la porción del cobro que retienen los agentes de venta. Netos + comisiones = ingreso percibido.
 - **Ingresos teóricos**: los días de visita valuados a la tarifa filtro de residente nacional de un día vigente en cada dependencia y período.
-- **Moneda**: todos los importes pueden leerse a pesos constantes por CER (vista inicial, la misma del informe), en dólares o a pesos corrientes. A pesos constantes, cada importe diario se multiplica por el cociente entre el CER del 30/09/2026 (fecha de cierre) y el CER de ese día (serie del BCRA), de modo que queda expresado en pesos de septiembre de 2026; en dólares, por la cotización del dólar de ese día (blue hasta el 12/12/23 y oficial desde el 13/12/23; fines de semana y feriados toman la última cotización hábil).
+- **Moneda**: todos los importes pueden leerse a pesos constantes por CER (vista inicial, la misma del informe), en dólares o a pesos corrientes. A pesos constantes, cada importe diario se multiplica por el cociente entre el CER del 31/10/2026 (fecha de cierre) y el CER de ese día (serie del BCRA), de modo que queda expresado en pesos de octubre de 2026; en dólares, por la cotización del dólar de ese día (blue hasta el 12/12/23 y oficial desde el 13/12/23; fines de semana y feriados toman la última cotización hábil).
 
-Controles: selector de dependencia; filtro de período anual (oct 23–sep 24, oct 24–sep 25, oct 25–sep 26 o el trienio completo; al abrir muestra el último ciclo, y cada indicador y tarjeta agrega en una línea inferior el total del trienio); categorías de visitante (residentes, no residentes, vehículos y adicionales) combinables y acumulables; selector de moneda (pesos constantes por CER, dólares o pesos corrientes), que se aplica a indicadores, tablas, gráficos, tarjetas y CSV; series de ingresos seleccionables; modo *acumuladas* o *superpuestas*; tarjetas por dependencia con la métrica elegida; y descarga del CSV de la vista activa.
+Controles: selector de dependencia; filtro de período anual (nov 23–oct 24, nov 24–oct 25, nov 25–oct 26 o el trienio completo; al abrir muestra el último ciclo, y cada indicador y tarjeta agrega en una línea inferior el total del trienio); categorías de visitante (residentes, no residentes, vehículos y adicionales) combinables y acumulables; selector de moneda (pesos constantes por CER, dólares o pesos corrientes), que se aplica a indicadores, tablas, gráficos, tarjetas y CSV; series de ingresos seleccionables; modo *acumuladas* o *superpuestas*; tarjetas por dependencia con la métrica elegida; y descarga del CSV de la vista activa.
 
-Las líneas verticales punteadas marcan los cambios de tarifa filtro (P2 a P6).
+Las líneas verticales punteadas marcan los cambios de tarifa filtro (P3 a P6).
 
-El informe completo en PDF (`Informe_Accesos_trienal_sep26.pdf`) se abre desde el enlace del encabezado y desde «Descargar el informe completo», al pie del tablero.
+El informe completo en PDF (`Informe_Accesos_trienal_oct26.pdf`) se abre desde el enlace del encabezado y desde «Descargar el informe completo», al pie del tablero.
 
 ## Publicar en GitHub Pages
 
@@ -42,7 +42,7 @@ El archivo `.nojekyll` evita que GitHub Pages procese el sitio con Jekyll.
 | Archivo | Contenido |
 | --- | --- |
 | `index.html` | Tablero completo: datos, estilos, gráficos y logo institucional embebidos en un único archivo |
-| `Informe_Accesos_trienal_sep26.pdf` | Informe de accesos, octubre 2023 – septiembre 2026, enlazado desde el tablero |
+| `Informe_Accesos_trienal_oct26.pdf` | Informe de accesos, noviembre 2023 – octubre 2026, enlazado desde el tablero |
 | `.nojekyll` | Marca para GitHub Pages |
 | `README.md` | Este archivo |
 
